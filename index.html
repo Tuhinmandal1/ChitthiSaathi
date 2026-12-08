@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ChitthiSaathi</title>
+<meta name="description" content="ChitthiSaathi explains letters, bills and messages in your language.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Yatra+One&family=Mukta:wght@400;500;700&family=Kalam:wght@400;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="bar"></div>
+<div class="airmail"></div>
+
+<header class="wrap">
+  <div>
+    <div class="brand">ChitthiSaathi · चिट्ठीसाथी</div>
+    <h1><span style="--i:0">Got</span> <span style="--i:1">a</span> <span style="--i:2">letter?</span> <span style="--i:3">Know</span> <span style="--i:4">what</span> <span style="--i:5">to</span> <span style="--i:6">do.</span></h1>
+    <p class="hi">चिट्ठी समझ नहीं आई? साथी से पूछिए।</p>
+    <p>Take a photo, share a message or paste text. ChitthiSaathi translates it into the language you choose, explains it simply, reads it aloud and reminds you before the last date.</p>
+    <a class="btn" href="#how">See how it works</a>
+  </div>
+  <div class="env" aria-hidden="true">
+    <div class="back"></div>
+    <div class="note">प्रिय उपभोक्ता,<br>आपका बिल बकाया है…<br>अंतिम तिथि?</div>
+    <div class="front"></div>
+    <div class="flap" style="z-index:-1"></div>
+    <div class="stamp">समझ<br>गए!</div>
+  </div>
+</header>
+
+<section class="band">
+  <div class="wrap">
+    <h2 class="rv">Important papers use difficult words</h2>
+    <p class="rv">A missed line can mean a late fee, a stopped service or a lost benefit. Many people wait for a relative or neighbour to read the letter for them.</p>
+    <div class="words">
+      <b class="rv">बकाया राशि</b><b class="rv" style="--d:.1s">अधिभार</b><b class="rv" style="--d:.2s">विच्छेदन</b><b class="rv" style="--d:.3s">KYC pending</b><b class="rv" style="--d:.4s">without prejudice</b>
+    </div>
+  </div>
+</section>
+
+<section class="wrap ways">
+  <h2 class="rv">Three ways to give it a message</h2>
+  <ul class="grid">
+    <li class="rv"><div class="demo snap" aria-hidden="true"><b>📄</b></div><h3>Take a photo</h3><p>For paper letters, bills and notices.</p></li>
+    <li class="rv" style="--d:.15s"><div class="demo share" aria-hidden="true"><span>बिल बकाया है…</span><em>ChitthiSaathi</em></div><h3>Share it directly</h3><p>In your messaging app, select the message, tap Share and choose ChitthiSaathi.</p></li>
+    <li class="rv" style="--d:.3s"><div class="demo paste" aria-hidden="true"><span>आपका बिल बकाया है</span></div><h3>Copy and paste</h3><p>Copy any text, open the app and paste it in.</p></li>
+  </ul>
+</section>
+
+<main class="wrap how" id="how">
+  <h2 class="rv">From envelope to action in six steps</h2>
+  <div class="scrolly">
+    <div class="stage" id="stage" data-step="1">
+      <div class="fit"><div class="phone">
+        <div class="letter">
+          <small>SAMPLE · नगर बिजली वितरण</small>
+          <p>विषय: बकाया विद्युत देयक</p>
+          <p>आपके खाते पर <mark>₹1,240 की राशि बकाया</mark> है।</p>
+          <p>कृपया <mark>18 दिसम्बर 2026 तक भुगतान</mark> करें।</p>
+          <p>विलम्ब होने पर <mark>₹50 अधिभार</mark> देय होगा।</p>
+        </div>
+        <i class="corner c1"></i><i class="corner c2"></i><i class="corner c3"></i><i class="corner c4"></i>
+        <div class="scan"></div>
+        <div class="status">Reading the words…</div>
+        <div class="cards">
+          <div style="--i:0"><b>यह क्या है?</b>बिजली का बकाया बिल</div>
+          <div style="--i:1"><b>क्या करना है?</b>₹1,240 जमा करें</div>
+          <div style="--i:2"><b>कब तक?</b>18 दिसम्बर 2026</div>
+        </div>
+        <div class="voice">
+          <div class="wave"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i><i style="--i:8"></i></div>
+          <p>“यह बिजली का बिल है। 18 दिसम्बर तक 1,240 रुपये जमा करें, नहीं तो 50 रुपये ज़्यादा लगेंगे।”</p>
+          <button class="btn" id="say" type="button">▶ सुनिए (Listen)</button>
+          <div id="sayMsg" role="status"></div>
+        </div>
+        <div class="cal"><strong>दिसम्बर 2026</strong><span>16</span><em>2 days before the last date</em></div>
+        <div class="toast">🔔 याद रखें: बिजली बिल 18 तारीख तक भरना है।</div>
+        <div class="shutter"></div>
+        <div class="flash"></div>
+        <div class="sample">Sample letter, not a real bill</div>
+      </div></div>
+    </div>
+    <div>
+      <section class="step on"><span class="num">Step 1</span><h3>Add your message</h3><p>Photograph the letter or choose a picture from your gallery. For a digital message, share it to the app or paste it.</p></section>
+      <section class="step"><span class="num">Step 2</span><h3>The app reads it</h3><p>It picks out the words on the page, in Hindi or English. If the photo is blurry, it asks for a new one instead of guessing.</p></section>
+      <section class="step"><span class="num">Step 3</span><h3>Three simple answers</h3><p>What is this? What do I have to do? By when? You get these first, without the legal wording.</p></section>
+      <section class="step"><span class="num">Step 4</span><h3>Check the proof</h3><p>The amount, date and penalty are highlighted on your own letter, so you or someone you trust can confirm them.</p></section>
+      <section class="step"><span class="num">Step 5</span><h3>Hear it in Hindi</h3><p>Press listen and the explanation is spoken aloud. This helps anyone who finds reading small print hard.</p></section>
+      <section class="step"><span class="num">Step 6</span><h3>Get a reminder</h3><p>Save the last date. Your phone reminds you two days early, while there is still time to act.</p></section>
+    </div>
+  </div>
+</main>
+
+<section class="wrap lang">
+  <h2 class="rv">Read it in your language</h2>
+  <p class="rv">Pick the language you are comfortable with. Tap one to see the sample bill explained.</p>
+  <div class="chips rv" id="chips">
+    <button type="button" lang="hi" aria-pressed="true" data-t="यह बिजली का बिल है। 18 दिसम्बर तक ₹1,240 जमा करें।">हिन्दी</button>
+    <button type="button" lang="en" aria-pressed="false" data-t="This is an electricity bill. Pay ₹1,240 by 18 December.">English</button>
+    <button type="button" lang="bn" aria-pressed="false" data-t="এটি বিদ্যুতের বিল। ১৮ ডিসেম্বরের মধ্যে ₹1,240 জমা দিন।">বাংলা</button>
+    <button type="button" lang="mr" aria-pressed="false" data-t="हे विजेचे बिल आहे. १८ डिसेंबरपर्यंत ₹1,240 भरा.">मराठी</button>
+    <button type="button" lang="ta" aria-pressed="false" data-t="இது மின் கட்டண பில். டிசம்பர் 18-க்குள் ₹1,240 செலுத்தவும்.">தமிழ்</button>
+    <button type="button" lang="te" aria-pressed="false" data-t="ఇది కరెంటు బిల్లు. డిసెంబర్ 18 లోపు ₹1,240 చెల్లించండి.">తెలుగు</button>
+  </div>
+  <p class="out rv"><span id="out" lang="hi" aria-live="polite">यह बिजली का बिल है। 18 दिसम्बर तक ₹1,240 जमा करें।</span></p>
+</section>
+
+<section class="wrap route">
+  <h2 class="rv">Built to be trusted</h2>
+  <ul class="grid">
+    <li class="rv"><h3>Says when unsure</h3><p>Unclear words are marked as unclear. Please confirm important matters with the sender.</p></li>
+    <li class="rv" style="--d:.15s"><h3>Careful with your papers</h3><p>Our goal is to delete each photo after it is explained, unless you choose to save it.</p></li>
+    <li class="rv" style="--d:.3s"><h3>Made for first-time users</h3><p>Large buttons, your own language and voice support.</p></li>
+  </ul>
+</section>
+
+<section class="wrap">
+  <h2 class="rv">Where we are today</h2>
+  <ul class="status-list">
+    <li class="done rv"><b>Photo capture:</b> first code written</li>
+    <li class="rv"><b>Next:</b> reading and explaining the letter</li>
+    <li class="rv"><b>Then:</b> sharing, pasting, translation, voice and highlighted proof</li>
+    <li class="rv"><b>After that:</b> reminders and testing with real users</li>
+  </ul>
+</section>
+
+<footer class="wrap">
+  <h2 class="rv">No one should fear an envelope</h2>
+  <a class="btn" href="#how">Watch the steps again</a>
+  <small>ChitthiSaathi is a hackathon prototype. The screens on this page show how the app is planned to work.</small>
+</footer>
+<div class="airmail"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
